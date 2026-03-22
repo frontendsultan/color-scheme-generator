@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Color Scheme Generator</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <header>
+      <nav id="nav">
+        <input type="color" name="" id="color-selector" data-color="true" />
+        <select id="scheme-selector" data-scheme="true">
+          <option value="Monochrome">Monochrome</option>
+          <option value="Monochrome-dark">Monochrome-dark</option>
+          <option value="Monochrome-light">Monochrome-light</option>
+          <option value="Analogic">Analogic</option>
+          <option value="Complement">Complement</option>
+          <option value="Analogic-complement">Analogic-complement</option>
+          <option value="Triad">Triad</option>
+        </select>
+        <button id="get-color-scheme" data-get>Get color scheme</button>
+      </nav>
+    </header>
+    <main>
+      <div class="colors" id="colors">
+        <div class="color">
+          <div class="color-slab"style="background-color:#F55A5A"></div>
+          <div class="color-code">#F55A5A</div>
+        </div>
+        <div class="color">
+          <div class="color-slab" style="background-color:#2B283A"></div>
+          <div class="color-code">#2B283A</div>
+        </div>
+        <div class="color">
+          <div class="color-slab" style="background-color:#FBF3AB"></div>
+          <div class="color-code">#FBF3AB</div>
+        </div>
+        <div class="color">
+          <div class="color-slab" style="background-color:#AAD1B6"></div>
+          <div class="color-code">#AAD1B6</div>
+        </div>
+        <div class="color">
+          <div class="color-slab" style="background-color:#A626D3"></div>
+          <div class="color-code">#A626D3</div>
+        </div>
+      </div>
+    </main>
+    <script src="index.js" type="module"></script>
+  </body>
+</html>
